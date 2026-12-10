@@ -38,10 +38,10 @@ export const { themes: appThemes, useTheme: useAppTheme } = defineThemes({
     },
   },
   dark: {
-    background: '#17150F',
+    background: '#1A1812',
     text: {
       baseColor: '#EEECE6',
-      mutedColor: '#ffffff80',
+      mutedColor: '#A8A191',
     },
     default: {
       color: 'rgba(255, 255, 255, 0.08)',

@@ -145,10 +145,10 @@ const tools = computed<ToolCategory[]>(() => [
       font-size: 30px;
       font-weight: 700;
       letter-spacing: 0.5px;
-      color: #eeece6;
+      color: #17150e;
 
       .title-accent {
-        color: #ecd598;
+        color: #17150e;
       }
     }
 
@@ -156,7 +156,7 @@ const tools = computed<ToolCategory[]>(() => [
       font-size: 11px;
       font-weight: 600;
       letter-spacing: 4px;
-      color: #d4af60;
+      color: #2b2416;
     }
   }
 }

@@ -28,6 +28,11 @@ export const darkThemeOverrides: GlobalThemeOverrides = {
     primaryColorPressed: '#B18B40FF',
     primaryColorSuppl: '#ECD598FF',
     textColorBase: '#EEECE6',
+    textColor1: '#F2F0EA',
+    textColor2: '#D6D0C2',
+    textColor3: '#A8A191',
+    fontSize: '15px',
+    fontSizeMedium: '15px',
   },
 
   Button: {
@@ -48,7 +53,12 @@ export const darkThemeOverrides: GlobalThemeOverrides = {
   },
 
   Menu: {
-    itemHeight: '32px',
+    itemHeight: '36px',
+    fontSize: '14px',
+    itemTextColor: '#D6D0C2',
+    itemIconColor: '#C9A75C',
+    itemTextColorHover: '#ECD598',
+    itemIconColorHover: '#ECD598',
   },
 
   Layout: {
@@ -58,8 +68,8 @@ export const darkThemeOverrides: GlobalThemeOverrides = {
   },
 
   Card: {
-    color: '#17150F',
-    borderColor: '#2A2519',
+    color: '#1A1812',
+    borderColor: '#2E2A1E',
   },
 
   Table: {

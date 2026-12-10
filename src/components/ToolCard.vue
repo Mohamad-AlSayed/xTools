@@ -12,7 +12,7 @@ const theme = useThemeVars();
   <router-link :to="tool.path" class="decoration-none">
     <c-card class="h-full transition transition-duration-0.5s !border-2px !hover:border-primary">
       <div flex items-center justify-between>
-        <n-icon class="text-neutral-400 dark:text-neutral-600" size="40" :component="tool.icon" />
+        <n-icon class="text-neutral-500 dark:text-#C9A75C" size="36" :component="tool.icon" />
 
         <div flex items-center gap-8px>
           <div
@@ -29,11 +29,11 @@ const theme = useThemeVars();
         </div>
       </div>
 
-      <div class="truncat my-5px text-lg text-black dark:text-white">
+      <div class="truncat my-6px text-lg font-600 text-black dark:text-#F2F0EA">
         {{ tool.name }}
       </div>
 
-      <div class="line-clamp-2 text-neutral-500 dark:text-neutral-400">
+      <div class="line-clamp-2 text-15px leading-snug text-neutral-600 dark:text-#C2BCAD">
         {{ tool.description }}
       </div>
     </c-card>
