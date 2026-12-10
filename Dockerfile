@@ -2,7 +2,8 @@
 FROM node:22-alpine AS build-stage
 ENV NPM_CONFIG_LOGLEVEL=warn \
     CI=true \
-    NODE_OPTIONS=--max-old-space-size=4096 \n    VITE_VERCEL_ENV=production
+    NODE_OPTIONS=--max-old-space-size=4096 \
+    VITE_VERCEL_ENV=production
 WORKDIR /app
 RUN npm install -g pnpm@9.11.0
 COPY package.json pnpm-lock.yaml ./
