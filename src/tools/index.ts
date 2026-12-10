@@ -13,6 +13,8 @@ import { tool as regexTester } from './regex-tester';
 import { tool as regexMemo } from './regex-memo';
 import { tool as markdownToHtml } from './markdown-to-html';
 import { tool as pdfSignatureChecker } from './pdf-signature-checker';
+import { tool as pdfMerger } from './pdf-merger';
+import { tool as pdfSplitter } from './pdf-splitter';
 import { tool as numeronymGenerator } from './numeronym-generator';
 import { tool as macAddressGenerator } from './mac-address-generator';
 import { tool as textToBinary } from './text-to-binary';
@@ -138,6 +140,10 @@ export const toolsByCategory: ToolCategory[] = [
       jsonDiff,
       safelinkDecoder,
     ],
+  },
+  {
+    name: 'PDF',
+    components: [pdfMerger, pdfSplitter],
   },
   {
     name: 'Images and videos',
