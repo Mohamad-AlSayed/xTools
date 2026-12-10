@@ -14,7 +14,6 @@ import { useToolStore } from '@/tools/tools.store';
 import CollapsibleToolMenu from '@/components/CollapsibleToolMenu.vue';
 
 const styleStore = useStyleStore();
-const brandTextColor = computed(() => (styleStore.isDarkTheme ? '#eeece6' : '#17150e'));
 const brandSubColor = computed(() => (styleStore.isDarkTheme ? '#d4af60' : '#9f7e2d'));
 const { t } = useI18n();
 
@@ -31,11 +30,8 @@ const tools = computed<ToolCategory[]>(() => [
   <MenuLayout class="menu-layout" :class="{ isSmallScreen: styleStore.isSmallScreen }">
     <template #sider>
       <RouterLink to="/" class="brand" aria-label="xTools">
-        <img class="brand-mark" src="/xtools-mark.png" height="28" alt="">
-        <span class="brand-text">
-          XTOOLS
-          <small>BY MS</small>
-        </span>
+        <img class="brand-wordmark" src="/xtools-wordmark.png" height="36" alt="xTools">
+        <small class="brand-by">BY MS</small>
       </RouterLink>
 
       <div class="sider-content">
@@ -114,7 +110,7 @@ const tools = computed<ToolCategory[]>(() => [
 }
 
 .sider-content {
-  padding-top: 76px;
+  padding-top: 92px;
   padding-bottom: 200px;
 }
 
@@ -124,34 +120,23 @@ const tools = computed<ToolCategory[]>(() => [
   left: 0;
   z-index: 10;
   display: flex;
-  align-items: center;
-  gap: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
   width: 100%;
   padding: 18px 20px;
   text-decoration: none;
 
-  .brand-mark {
-    flex: none;
+  .brand-wordmark {
     width: auto;
-    height: 28px;
+    height: 36px;
   }
 
-  .brand-text {
-    display: flex;
-    flex-direction: column;
-    font-size: 17px;
-    font-weight: 700;
-    line-height: 1.1;
-    letter-spacing: 0.13em;
-    color: v-bind(brandTextColor);
-
-    small {
-      margin-top: 3px;
-      font-size: 9px;
-      font-weight: 500;
-      letter-spacing: 0.3em;
-      color: v-bind(brandSubColor);
-    }
+  .brand-by {
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    color: v-bind(brandSubColor);
   }
 }
 </style>
