@@ -14,6 +14,7 @@ import { useToolStore } from '@/tools/tools.store';
 import CollapsibleToolMenu from '@/components/CollapsibleToolMenu.vue';
 
 const styleStore = useStyleStore();
+const brandBackground = computed(() => (styleStore.isDarkTheme ? '#0d0e0c' : '#ffffff'));
 const brandSubColor = computed(() => (styleStore.isDarkTheme ? '#d4af60' : '#9f7e2d'));
 const { t } = useI18n();
 
@@ -110,15 +111,15 @@ const tools = computed<ToolCategory[]>(() => [
 }
 
 .sider-content {
-  padding-top: 92px;
+  padding-top: 8px;
   padding-bottom: 200px;
 }
 
 .brand {
-  position: absolute;
+  position: sticky;
   top: 0;
-  left: 0;
   z-index: 10;
+  background-color: v-bind(brandBackground);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
