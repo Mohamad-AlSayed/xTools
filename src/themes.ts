@@ -10,6 +10,7 @@ export const lightThemeOverrides: GlobalThemeOverrides = {
     primaryColorHover: '#B18B40FF',
     primaryColorPressed: '#7E6322FF',
     primaryColorSuppl: '#B18B40FF',
+    fontFamily: '\'Inter Variable\', Inter, ui-sans-serif, system-ui, -apple-system, \'Segoe UI\', Roboto, sans-serif',
   },
 
   Layout: { color: '#f5f3ee' },
@@ -29,8 +30,9 @@ export const darkThemeOverrides: GlobalThemeOverrides = {
     primaryColorSuppl: '#ECD598FF',
     textColorBase: '#EEECE6',
     textColor1: '#F2F0EA',
-    textColor2: '#D6D0C2',
-    textColor3: '#A8A191',
+    textColor2: '#D9D7D0',
+    textColor3: '#B8B6AF',
+    fontFamily: '\'Inter Variable\', Inter, ui-sans-serif, system-ui, -apple-system, \'Segoe UI\', Roboto, sans-serif',
     fontSize: '15px',
     fontSizeMedium: '15px',
   },
@@ -43,37 +45,37 @@ export const darkThemeOverrides: GlobalThemeOverrides = {
   },
 
   Notification: {
-    color: '#1D1A12',
+    color: '#141512',
   },
 
   AutoComplete: {
     peers: {
-      InternalSelectMenu: { height: '500px', color: '#17150F' },
+      InternalSelectMenu: { height: '500px', color: '#10110E' },
     },
   },
 
   Menu: {
     itemHeight: '36px',
     fontSize: '14px',
-    itemTextColor: '#D6D0C2',
+    itemTextColor: '#D9D7D0',
     itemIconColor: '#C9A75C',
     itemTextColorHover: '#ECD598',
     itemIconColorHover: '#ECD598',
   },
 
   Layout: {
-    color: '#0C0B08',
-    siderColor: '#13120D',
-    siderBorderColor: 'transparent',
+    color: '#090A09',
+    siderColor: '#0D0E0C',
+    siderBorderColor: 'rgba(255, 255, 255, 0.06)',
   },
 
   Card: {
-    color: '#1A1812',
-    borderColor: '#2E2A1E',
+    color: '#10110E',
+    borderColor: 'rgba(255, 255, 255, 0.07)',
   },
 
   Table: {
-    tdColor: '#17150F',
-    thColor: '#221F16',
+    tdColor: '#10110E',
+    thColor: '#161713',
   },
 };

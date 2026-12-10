@@ -2,11 +2,11 @@ import { defineThemes } from '../theme/theme.models';
 
 export const { useTheme } = defineThemes({
   dark: {
-    backgroundColor: '#1F1C14',
-    borderColor: '#2A2519',
+    backgroundColor: '#141512',
+    borderColor: 'rgba(255, 255, 255, 0.1)',
 
     focus: {
-      backgroundColor: '#D4AF601a',
+      backgroundColor: '#141512',
     },
   },
   light: {

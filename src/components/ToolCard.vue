@@ -29,11 +29,11 @@ const theme = useThemeVars();
         </div>
       </div>
 
-      <div class="truncat my-6px text-lg font-600 text-black dark:text-#F2F0EA">
+      <div class="truncat my-6px text-lg text-black font-600 dark:text-#EEECE6">
         {{ tool.name }}
       </div>
 
-      <div class="line-clamp-2 text-15px leading-snug text-neutral-600 dark:text-#C2BCAD">
+      <div class="line-clamp-2 text-15px text-neutral-600 leading-snug dark:text-#B8B6AF">
         {{ tool.description }}
       </div>
     </c-card>

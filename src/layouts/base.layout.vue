@@ -29,7 +29,6 @@ const tools = computed<ToolCategory[]>(() => [
   <MenuLayout class="menu-layout" :class="{ isSmallScreen: styleStore.isSmallScreen }">
     <template #sider>
       <RouterLink to="/" class="brand" aria-label="xTools">
-        <img src="/xtools-mark-128.png" width="32" height="32" alt="">
         <span class="brand-text">
           XTOOLS
           <small>BY MS</small>
@@ -127,10 +126,6 @@ const tools = computed<ToolCategory[]>(() => [
   width: 100%;
   padding: 18px 20px;
   text-decoration: none;
-
-  img {
-    flex: none;
-  }
 
   .brand-text {
     display: flex;

@@ -6,6 +6,7 @@ import { registerSW } from 'virtual:pwa-register';
 import shadow from 'vue-shadow-dom';
 import { plausible } from './plugins/plausible.plugin';
 
+import './assets/fonts/inter.css';
 import 'virtual:uno.css';
 
 import { naive } from './plugins/naive.plugin';
