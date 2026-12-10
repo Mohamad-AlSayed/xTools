@@ -2,8 +2,8 @@ import { defineThemes } from '../theme/theme.models';
 
 export const { useTheme } = defineThemes({
   dark: {
-    backgroundColor: '#232323',
-    borderColor: '#282828',
+    backgroundColor: '#17150F',
+    borderColor: '#2A2519',
   },
   light: {
     backgroundColor: '#ffffff',

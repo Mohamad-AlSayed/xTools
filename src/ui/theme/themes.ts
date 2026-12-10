@@ -13,10 +13,10 @@ export const { themes: appThemes, useTheme: useAppTheme } = defineThemes({
       colorPressed: 'rgba(46, 51, 56, 0.22)',
     },
     primary: {
-      color: '#18a058',
-      colorHover: '#1ea54c',
-      colorPressed: '#0C7A43',
-      colorFaded: '#18a0582f',
+      color: '#9F7E2D',
+      colorHover: '#B18B40',
+      colorPressed: '#7E6322',
+      colorFaded: '#9F7E2D2f',
     },
     warning: {
       color: '#f59e0b',
@@ -38,9 +38,9 @@ export const { themes: appThemes, useTheme: useAppTheme } = defineThemes({
     },
   },
   dark: {
-    background: '#1e1e1e',
+    background: '#17150F',
     text: {
-      baseColor: '#ffffffd1',
+      baseColor: '#EEECE6',
       mutedColor: '#ffffff80',
     },
     default: {
@@ -49,10 +49,10 @@ export const { themes: appThemes, useTheme: useAppTheme } = defineThemes({
       colorPressed: 'rgba(255, 255, 255, 0.24)',
     },
     primary: {
-      color: '#1ea54c',
-      colorHover: '#36AD6A',
-      colorPressed: '#0C7A43',
-      colorFaded: '#18a0582f',
+      color: '#D4AF60',
+      colorHover: '#ECD598',
+      colorPressed: '#B18B40',
+      colorFaded: '#D4AF602f',
     },
     warning: {
       color: '#f59e0b',
