@@ -5,7 +5,6 @@ import { RouterLink } from 'vue-router';
 import { Home2, Menu2 } from '@vicons/tabler';
 
 import { storeToRefs } from 'pinia';
-import HeroGradient from '../assets/hero-gradient.svg?component';
 import MenuLayout from '../components/MenuLayout.vue';
 import NavbarButtons from '../components/NavbarButtons.vue';
 import { useStyleStore } from '@/stores/style.store';
@@ -29,16 +28,12 @@ const tools = computed<ToolCategory[]>(() => [
 <template>
   <MenuLayout class="menu-layout" :class="{ isSmallScreen: styleStore.isSmallScreen }">
     <template #sider>
-      <RouterLink to="/" class="hero-wrapper">
-        <HeroGradient class="gradient" />
-        <div class="text-wrapper">
-          <div class="title">
-            x<span class="title-accent">Tools</span>
-          </div>
-          <div class="byline">
-            BY MS
-          </div>
-        </div>
+      <RouterLink to="/" class="brand" aria-label="xTools">
+        <img src="/xtools-mark-128.png" width="32" height="32" alt="">
+        <span class="brand-text">
+          XTOOLS
+          <small>BY MS</small>
+        </span>
       </RouterLink>
 
       <div class="sider-content">
@@ -117,46 +112,41 @@ const tools = computed<ToolCategory[]>(() => [
 }
 
 .sider-content {
-  padding-top: 160px;
+  padding-top: 76px;
   padding-bottom: 200px;
 }
 
-.hero-wrapper {
+.brand {
   position: absolute;
-  display: block;
+  top: 0;
   left: 0;
-  width: 100%;
   z-index: 10;
-  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 18px 20px;
+  text-decoration: none;
 
-  .gradient {
-    margin-top: -65px;
+  img {
+    flex: none;
   }
 
-  .text-wrapper {
-    position: absolute;
-    left: 0;
-    width: 100%;
-    text-align: center;
-    top: 16px;
-    color: #fff;
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: 0.13em;
+    color: #eeece6;
 
-    .title {
-      font-size: 30px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      color: #17150e;
-
-      .title-accent {
-        color: #17150e;
-      }
-    }
-
-    .byline {
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 4px;
-      color: #2b2416;
+    small {
+      margin-top: 3px;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: 0.3em;
+      color: #d4af60;
     }
   }
 }
