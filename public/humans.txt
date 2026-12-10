@@ -1,4 +1,5 @@
 /* TEAM */
-Developer: Corentin Thomasset
-Site: https://github.com/CorentinTh
-Twitter: @cthmsst
+xTools by MS
+
+/* BASED ON */
+IT-Tools by Corentin Thomasset - https://github.com/CorentinTh/it-tools (GPL-3.0)

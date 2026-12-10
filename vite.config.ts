@@ -57,14 +57,15 @@ export default defineConfig({
       registerType: 'autoUpdate',
       strategies: 'generateSW',
       manifest: {
-        name: 'IT Tools',
-        description: 'Aggregated set of useful tools for developers.',
+        name: 'xTools by MS',
+        short_name: 'xTools',
+        description: 'Developer & IT tools by MS.',
         display: 'standalone',
-        lang: 'fr-FR',
-        start_url: `${baseUrl}?utm_source=pwa&utm_medium=pwa`,
+        lang: 'en',
+        start_url: baseUrl,
         orientation: 'any',
-        theme_color: '#18a058',
-        background_color: '#f1f5f9',
+        theme_color: '#090A09',
+        background_color: '#090A09',
         icons: [
           {
             src: '/favicon-16x16.png',

@@ -14,6 +14,8 @@ import { useToolStore } from '@/tools/tools.store';
 import CollapsibleToolMenu from '@/components/CollapsibleToolMenu.vue';
 
 const styleStore = useStyleStore();
+const brandTextColor = computed(() => (styleStore.isDarkTheme ? '#eeece6' : '#17150e'));
+const brandSubColor = computed(() => (styleStore.isDarkTheme ? '#d4af60' : '#9f7e2d'));
 const { t } = useI18n();
 
 const toolStore = useToolStore();
@@ -29,6 +31,7 @@ const tools = computed<ToolCategory[]>(() => [
   <MenuLayout class="menu-layout" :class="{ isSmallScreen: styleStore.isSmallScreen }">
     <template #sider>
       <RouterLink to="/" class="brand" aria-label="xTools">
+        <img class="brand-mark" src="/xtools-mark.png" height="28" alt="">
         <span class="brand-text">
           XTOOLS
           <small>BY MS</small>
@@ -127,6 +130,12 @@ const tools = computed<ToolCategory[]>(() => [
   padding: 18px 20px;
   text-decoration: none;
 
+  .brand-mark {
+    flex: none;
+    width: auto;
+    height: 28px;
+  }
+
   .brand-text {
     display: flex;
     flex-direction: column;
@@ -134,14 +143,14 @@ const tools = computed<ToolCategory[]>(() => [
     font-weight: 700;
     line-height: 1.1;
     letter-spacing: 0.13em;
-    color: #eeece6;
+    color: v-bind(brandTextColor);
 
     small {
       margin-top: 3px;
       font-size: 9px;
       font-weight: 500;
       letter-spacing: 0.3em;
-      color: #d4af60;
+      color: v-bind(brandSubColor);
     }
   }
 }
