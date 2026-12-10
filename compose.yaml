@@ -1,0 +1,16 @@
+# xTools by MS — production container (served behind aaPanel nginx).
+# Deploy: XTOOLS_TAG=<git sha> docker compose up -d --build
+name: xtools
+services:
+  web:
+    build: .
+    image: xtools:${XTOOLS_TAG:-latest}
+    container_name: xtools-web
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:18989:80"
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
