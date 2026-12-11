@@ -1,4 +1,4 @@
-import { PDFDocument } from 'pdf-lib';
+import { PDFDocument } from '@cantoo/pdf-lib';
 
 // Adapted from omni-tools (MIT, https://github.com/iib0011/omni-tools)
 export async function mergePdfFiles(files: File[]): Promise<Uint8Array> {

@@ -27,13 +27,16 @@ function triggerFileInput() {
 }
 
 function handleFileInput(event: Event) {
-  const files = (event.target as HTMLInputElement).files;
+  const input = event.target as HTMLInputElement;
 
-  handleUpload(files);
+  handleUpload(input.files);
+  // Allows selecting the same file again
+  input.value = '';
 }
 
 function handleDrop(event: DragEvent) {
   event.preventDefault();
+  isOverDropZone.value = false;
   const files = event.dataTransfer?.files;
 
   handleUpload(files);

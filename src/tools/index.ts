@@ -15,6 +15,16 @@ import { tool as markdownToHtml } from './markdown-to-html';
 import { tool as pdfSignatureChecker } from './pdf-signature-checker';
 import { tool as pdfMerger } from './pdf-merger';
 import { tool as pdfSplitter } from './pdf-splitter';
+import { tool as pdfRotator } from './pdf-rotator';
+import { tool as pdfProtector } from './pdf-protector';
+import { tool as pdfToImages } from './pdf-to-images';
+import { tool as imagesToPdf } from './images-to-pdf';
+import { tool as imageCompressor } from './image-compressor';
+import { tool as imageResizer } from './image-resizer';
+import { tool as imageConverter } from './image-converter';
+import { tool as imageCropper } from './image-cropper';
+import { tool as imageRotator } from './image-rotator';
+import { tool as imageWatermark } from './image-watermark';
 import { tool as numeronymGenerator } from './numeronym-generator';
 import { tool as macAddressGenerator } from './mac-address-generator';
 import { tool as textToBinary } from './text-to-binary';
@@ -143,11 +153,22 @@ export const toolsByCategory: ToolCategory[] = [
   },
   {
     name: 'PDF',
-    components: [pdfMerger, pdfSplitter],
+    components: [pdfMerger, pdfSplitter, pdfRotator, pdfProtector, pdfToImages, imagesToPdf],
   },
   {
     name: 'Images and videos',
-    components: [qrCodeGenerator, wifiQrCodeGenerator, svgPlaceholderGenerator, cameraRecorder],
+    components: [
+      imageCompressor,
+      imageResizer,
+      imageConverter,
+      imageCropper,
+      imageRotator,
+      imageWatermark,
+      qrCodeGenerator,
+      wifiQrCodeGenerator,
+      svgPlaceholderGenerator,
+      cameraRecorder,
+    ],
   },
   {
     name: 'Development',

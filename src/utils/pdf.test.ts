@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { parsePageRanges } from './pdf-splitter.service';
+import { parsePageRanges } from './pdf';
 
-describe('pdf-splitter', () => {
+describe('pdf utils', () => {
   describe('parsePageRanges', () => {
     it('returns every page for an empty selection', () => {
       expect(parsePageRanges('', 3)).to.eql([1, 2, 3]);

@@ -326,6 +326,46 @@ tools:
     title: PDF page extractor
     description: Keep only the pages you need from a PDF, using ranges like 1-3, 5, 8-. Files never leave your browser.
 
+  pdf-rotator:
+    title: PDF rotator
+    description: Rotate all pages of a PDF, or only the ones you choose. Files never leave your browser.
+
+  pdf-protector:
+    title: PDF password protection
+    description: Encrypt a PDF with a password (AES-256), so it cannot be opened without it. Files never leave your browser.
+
+  pdf-to-images:
+    title: PDF to images
+    description: Convert PDF pages to PNG or JPG images. Files never leave your browser.
+
+  images-to-pdf:
+    title: Images to PDF
+    description: Combine images into one PDF document, one image per page. Files never leave your browser.
+
+  image-compressor:
+    title: Image compressor
+    description: Reduce the size of an image by adjusting its quality and dimensions. Files never leave your browser.
+
+  image-resizer:
+    title: Image resizer
+    description: Change the dimensions of an image, with or without keeping its proportions. Files never leave your browser.
+
+  image-converter:
+    title: Image converter
+    description: Convert images to PNG, JPG or WebP. SVG, GIF, BMP and AVIF files work as input too. Files never leave your browser.
+
+  image-cropper:
+    title: Image cropper
+    description: Cut out the part of an image you need by dragging over it. Files never leave your browser.
+
+  image-rotator:
+    title: Image rotator
+    description: Rotate an image, or flip it horizontally and vertically. Files never leave your browser.
+
+  image-watermark:
+    title: Image watermark
+    description: Add a text watermark to an image, once or repeated over the whole picture. Files never leave your browser.
+
   pdf-signature-checker:
     title: PDF signature checker
     description: Verify the signatures of a PDF file. A signed PDF file contains one or more signatures that may be used to determine whether the contents of the file have been altered since the file was signed.
