@@ -10,7 +10,7 @@ const theme = useThemeVars();
 
 <template>
   <router-link :to="tool.path" class="decoration-none">
-    <c-card class="h-full transition transition-duration-0.5s !border-2px !hover:border-primary">
+    <c-card class="h-full !border-2px hover:transition hover:duration-300 !hover:border-primary">
       <div flex items-center justify-between>
         <n-icon class="text-neutral-500 dark:text-#C9A75C" size="36" :component="tool.icon" />
 
