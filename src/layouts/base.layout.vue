@@ -53,6 +53,11 @@ const tools = computed<ToolCategory[]>(() => [
             </c-link>
             · GPL-3.0
           </div>
+          <div>
+            <c-link target="_blank" rel="noopener" href="https://github.com/Mohamad-AlSayed/xTools">
+              Source code
+            </c-link>
+          </div>
         </div>
       </div>
     </template>

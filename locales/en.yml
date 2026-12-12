@@ -31,11 +31,11 @@ about:
   content: >
     # About xTools
 
-    xTools by MS is a private hub of handy tools for developers and people working in IT. Everything runs in your browser unless a tool clearly says otherwise.
+    xTools by MS is a hub of handy tools for developers and people working in IT. Everything runs in your browser unless a tool clearly says otherwise.
 
     ## Credits and license
 
-    xTools is based on the open-source project [IT-Tools](https://github.com/CorentinTh/it-tools) by Corentin Thomasset, released under the GPL-3.0 license. xTools keeps the same license. Third-party open-source libraries are used in some tools.
+    xTools is based on the open-source project [IT-Tools](https://github.com/CorentinTh/it-tools) by Corentin Thomasset, released under the GPL-3.0 license. xTools keeps the same license and its [source code](https://github.com/Mohamad-AlSayed/xTools) is public. Third-party open-source libraries are used in some tools.
 
 404:
   notFound: '404 Not Found'
