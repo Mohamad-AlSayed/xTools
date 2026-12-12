@@ -4,7 +4,7 @@ A hub of handy tools for developers and people working in IT: https://xtools.ms.
 
 Every tool runs in the browser. Files you open in the PDF and image tools are processed on your device and are never uploaded.
 
-Large engines and models (OCR, PDF compression, background removal) are served by xTools itself from , copied from their npm packages at build time by . No third-party CDN is used.
+Large engines and models (OCR, PDF compression, background removal) are served by xTools itself from `/vendor/`, copied from their npm packages at build time by `vite.config.vendor.ts`. No third-party CDN is used.
 
 ## Development
 

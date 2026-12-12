@@ -33,4 +33,4 @@ coverage
 /playwright/.cache/
 # Webkit with playwright creates a salt file
 salt
-tsconfig.app.tsbuildinfo
+*.tsbuildinfo
