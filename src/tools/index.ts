@@ -15,6 +15,11 @@ import { tool as markdownToHtml } from './markdown-to-html';
 import { tool as pdfSignatureChecker } from './pdf-signature-checker';
 import { tool as pdfMerger } from './pdf-merger';
 import { tool as pdfSplitter } from './pdf-splitter';
+import { tool as jsonValidator } from './json-validator';
+import { tool as jsonEscaper } from './json-escaper';
+import { tool as jsonKeySorter } from './json-key-sorter';
+import { tool as jsObjectToJson } from './js-object-to-json';
+import { tool as xmlValidator } from './xml-validator';
 import { tool as csvToJson } from './csv-to-json';
 import { tool as tsvToJson } from './tsv-to-json';
 import { tool as csvToXml } from './csv-to-xml';
@@ -200,10 +205,15 @@ export const toolsByCategory: ToolCategory[] = [
       jsonViewer,
       jsonMinify,
       jsonToCsv,
+      jsonValidator,
+      jsonKeySorter,
+      jsonEscaper,
+      jsObjectToJson,
       sqlPrettify,
       chmodCalculator,
       dockerRunToDockerComposeConverter,
       xmlFormatter,
+      xmlValidator,
       yamlViewer,
       emailNormalizer,
       regexTester,

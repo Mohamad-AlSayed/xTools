@@ -426,6 +426,26 @@ tools:
     title: CSV column swapper
     description: Swap the places of two columns in a CSV. Your data never leaves your browser.
 
+  json-validator:
+    title: JSON validator
+    description: Check whether JSON is valid, and see the line and column of the first error. Your data never leaves your browser.
+
+  json-escaper:
+    title: JSON string escaper
+    description: Escape text to put it inside a JSON string, or turn an escaped JSON string back into text. Your data never leaves your browser.
+
+  json-key-sorter:
+    title: JSON key sorter
+    description: Sort the keys of every object in JSON alphabetically, at every level. Your data never leaves your browser.
+
+  js-object-to-json:
+    title: JavaScript object to JSON
+    description: Turn a JavaScript object, with unquoted keys, single quotes, comments or trailing commas, into valid JSON. Your data never leaves your browser.
+
+  xml-validator:
+    title: XML validator
+    description: Check whether XML is well-formed, and see where the first error is. Your data never leaves your browser.
+
   pdf-signature-checker:
     title: PDF signature checker
     description: Verify the signatures of a PDF file. A signed PDF file contains one or more signatures that may be used to determine whether the contents of the file have been altered since the file was signed.
