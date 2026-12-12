@@ -30,7 +30,16 @@ const { transformer, inputValidationRules, inputLabel, outputLabel, outputLangua
 const inputElement = ref<typeof CInputText>();
 
 const input = ref(inputDefault.value);
-const output = computed(() => transformer.value(input.value));
+// A transformer may throw an Error to explain why the input cannot be converted.
+const conversion = computed(() => {
+  try {
+    return { output: transformer.value(input.value), error: '' };
+  }
+  catch (error) {
+    return { output: '', error: error instanceof Error ? error.message : String(error) };
+  }
+});
+const output = computed(() => conversion.value.output);
 </script>
 
 <template>
@@ -52,6 +61,9 @@ const output = computed(() => transformer.value(input.value));
     <div mb-5px>
       {{ outputLabel }}
     </div>
+    <c-alert v-if="conversion.error" mb-2>
+      {{ conversion.error }}
+    </c-alert>
     <textarea-copyable :value="output" :language="outputLanguage" :follow-height-of="inputElement?.inputWrapperRef" />
   </div>
 </template>

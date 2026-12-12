@@ -15,6 +15,16 @@ import { tool as markdownToHtml } from './markdown-to-html';
 import { tool as pdfSignatureChecker } from './pdf-signature-checker';
 import { tool as pdfMerger } from './pdf-merger';
 import { tool as pdfSplitter } from './pdf-splitter';
+import { tool as csvToJson } from './csv-to-json';
+import { tool as tsvToJson } from './tsv-to-json';
+import { tool as csvToXml } from './csv-to-xml';
+import { tool as csvToYaml } from './csv-to-yaml';
+import { tool as csvToTsv } from './csv-to-tsv';
+import { tool as csvSeparatorChanger } from './csv-separator-changer';
+import { tool as csvTransposer } from './csv-transposer';
+import { tool as csvRecordChecker } from './csv-record-checker';
+import { tool as csvColumnInserter } from './csv-column-inserter';
+import { tool as csvColumnSwapper } from './csv-column-swapper';
 import { tool as pdfCompressor } from './pdf-compressor';
 import { tool as pdfImageExtractor } from './pdf-image-extractor';
 import { tool as pdfFormFiller } from './pdf-form-filler';
@@ -155,6 +165,10 @@ export const toolsByCategory: ToolCategory[] = [
       jsonDiff,
       safelinkDecoder,
     ],
+  },
+  {
+    name: 'CSV',
+    components: [csvToJson, tsvToJson, csvToXml, csvToYaml, csvToTsv, csvSeparatorChanger, csvTransposer, csvRecordChecker, csvColumnInserter, csvColumnSwapper],
   },
   {
     name: 'PDF',

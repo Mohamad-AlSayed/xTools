@@ -386,6 +386,46 @@ tools:
     title: Background remover
     description: Remove the background of a photo with an AI model that runs on your device. Files never leave your browser.
 
+  csv-to-json:
+    title: CSV to JSON
+    description: Convert CSV to JSON, as objects named by the header row or as plain arrays. Your data never leaves your browser.
+
+  tsv-to-json:
+    title: TSV to JSON
+    description: Convert tab-separated values, as copied from a spreadsheet, to JSON. Your data never leaves your browser.
+
+  csv-to-xml:
+    title: CSV to XML
+    description: Convert CSV to XML, one element per row with the header names as child elements. Your data never leaves your browser.
+
+  csv-to-yaml:
+    title: CSV to YAML
+    description: Convert CSV to YAML, one list item per row. Your data never leaves your browser.
+
+  csv-to-tsv:
+    title: CSV to TSV
+    description: Convert CSV to tab-separated values, ready to paste into a spreadsheet. Your data never leaves your browser.
+
+  csv-separator-changer:
+    title: CSV separator changer
+    description: Change the separator of a CSV file, for example from semicolons to commas. Your data never leaves your browser.
+
+  csv-transposer:
+    title: CSV transposer
+    description: Turn the rows of a CSV into columns and the columns into rows. Your data never leaves your browser.
+
+  csv-record-checker:
+    title: CSV record checker
+    description: Find the rows of a CSV that have missing values or more fields than the header. Your data never leaves your browser.
+
+  csv-column-inserter:
+    title: CSV column inserter
+    description: Add a column to a CSV at any position, with the same value in every row. Your data never leaves your browser.
+
+  csv-column-swapper:
+    title: CSV column swapper
+    description: Swap the places of two columns in a CSV. Your data never leaves your browser.
+
   pdf-signature-checker:
     title: PDF signature checker
     description: Verify the signatures of a PDF file. A signed PDF file contains one or more signatures that may be used to determine whether the contents of the file have been altered since the file was signed.
