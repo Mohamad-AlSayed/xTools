@@ -36,9 +36,11 @@ function getVendorFiles(): Record<string, string> {
     files[`${vendorPaths.tesseractLanguages}/${language}.traineddata.gz`]
       = join(packageDir(`@tesseract.js-data/${language}`), `4.0.0_best_int/${language}.traineddata.gz`);
   }
-  for (const file of ['gs.mjs', 'gs.js', 'browser.js', 'gs.wasm']) {
+  for (const file of ['gs.js', 'browser.js', 'gs.wasm']) {
     files[`${vendorPaths.ghostscript}/${file}`] = join(ghostscript, file);
   }
+  // The module entry gets a .js name, which every server sends as JavaScript.
+  files[`${vendorPaths.ghostscript}/gs-module.js`] = join(ghostscript, 'gs.mjs');
   const resources = JSON.parse(readFileSync(join(imglyData, 'resources.json'), 'utf8'));
   for (const resource of backgroundRemovalResources) {
     for (const { hash } of resources[resource].chunks) {

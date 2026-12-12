@@ -8,7 +8,7 @@ interface CompressRequest {
 addEventListener('message', async ({ data }: MessageEvent<CompressRequest>) => {
   const { input, quality, ghostscriptUrl } = data;
   try {
-    const { default: createGhostscript } = await import(/* @vite-ignore */ `${ghostscriptUrl}/gs.mjs`);
+    const { default: createGhostscript } = await import(/* @vite-ignore */ `${ghostscriptUrl}/gs-module.js`);
     const gs = await createGhostscript({
       locateFile: (fileName: string) => `${ghostscriptUrl}/${fileName}`,
       print: () => {},
