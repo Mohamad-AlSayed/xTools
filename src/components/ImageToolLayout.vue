@@ -8,12 +8,14 @@ const props = withDefaults(defineProps<{
   result?: FileJobResult
   error?: string
   showPreview?: boolean
+  showSizeChange?: boolean
 }>(), {
   file: undefined,
   image: undefined,
   result: undefined,
   error: '',
   showPreview: true,
+  showSizeChange: true,
 });
 defineEmits<{ (event: 'fileUpload', file: File): void }>();
 
@@ -60,7 +62,7 @@ const sizeChange = computed(() => {
 
         <div mt-4 min-h-34px flex flex-wrap items-center justify-center gap-3>
           <template v-if="result && preview">
-            <span op-60>{{ preview.naturalWidth }} × {{ preview.naturalHeight }} · {{ formatBytes(result.size) }} · {{ sizeChange }}</span>
+            <span op-60>{{ preview.naturalWidth }} × {{ preview.naturalHeight }} · {{ formatBytes(result.size) }}<template v-if="showSizeChange"> · {{ sizeChange }}</template></span>
             <c-button type="primary" :href="result.url" :download="result.name">
               Download
             </c-button>

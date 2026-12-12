@@ -15,6 +15,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 import markdown from 'vite-plugin-vue-markdown';
 import svgLoader from 'vite-svg-loader';
 import { configDefaults } from 'vitest/config';
+import { vendorAssets } from './vite.config.vendor.js';
 
 const baseUrl = process.env.BASE_URL ?? '/';
 
@@ -55,6 +56,10 @@ export default defineConfig({
     svgLoader(),
     VitePWA({
       registerType: 'autoUpdate',
+      workbox: {
+        // Large engines and models are fetched only by the tools that need them.
+        globIgnores: ['vendor/**'],
+      },
       strategies: 'generateSW',
       manifest: {
         name: 'xTools by MS',
@@ -98,6 +103,7 @@ export default defineConfig({
       resolvers: [NaiveUiResolver(), IconsResolver({ prefix: 'icon' })],
     }),
     Unocss(),
+    vendorAssets(),
   ],
   base: baseUrl,
   resolve: {

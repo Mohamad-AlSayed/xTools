@@ -15,6 +15,11 @@ import { tool as markdownToHtml } from './markdown-to-html';
 import { tool as pdfSignatureChecker } from './pdf-signature-checker';
 import { tool as pdfMerger } from './pdf-merger';
 import { tool as pdfSplitter } from './pdf-splitter';
+import { tool as pdfCompressor } from './pdf-compressor';
+import { tool as pdfImageExtractor } from './pdf-image-extractor';
+import { tool as pdfFormFiller } from './pdf-form-filler';
+import { tool as imageOcr } from './image-ocr';
+import { tool as imageBackgroundRemover } from './image-background-remover';
 import { tool as pdfRotator } from './pdf-rotator';
 import { tool as pdfProtector } from './pdf-protector';
 import { tool as pdfToImages } from './pdf-to-images';
@@ -153,7 +158,7 @@ export const toolsByCategory: ToolCategory[] = [
   },
   {
     name: 'PDF',
-    components: [pdfMerger, pdfSplitter, pdfRotator, pdfProtector, pdfToImages, imagesToPdf],
+    components: [pdfMerger, pdfSplitter, pdfRotator, pdfProtector, pdfToImages, imagesToPdf, pdfCompressor, pdfImageExtractor, pdfFormFiller],
   },
   {
     name: 'Images and videos',
@@ -164,6 +169,8 @@ export const toolsByCategory: ToolCategory[] = [
       imageCropper,
       imageRotator,
       imageWatermark,
+      imageBackgroundRemover,
+      imageOcr,
       qrCodeGenerator,
       wifiQrCodeGenerator,
       svgPlaceholderGenerator,

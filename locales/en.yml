@@ -366,6 +366,26 @@ tools:
     title: Image watermark
     description: Add a text watermark to an image, once or repeated over the whole picture. Files never leave your browser.
 
+  pdf-compressor:
+    title: PDF compressor
+    description: Make a PDF smaller by compressing its images and fonts with Ghostscript. Files never leave your browser.
+
+  pdf-image-extractor:
+    title: PDF image extractor
+    description: Save the pictures embedded in a PDF as PNG files. Files never leave your browser.
+
+  pdf-form-filler:
+    title: PDF form filler
+    description: Fill in the fields of a PDF form and save it, optionally flattened. Files never leave your browser.
+
+  image-ocr:
+    title: Image to text (OCR)
+    description: Read the text in an image, in English, Arabic, German, French or Spanish. Files never leave your browser.
+
+  image-background-remover:
+    title: Background remover
+    description: Remove the background of a photo with an AI model that runs on your device. Files never leave your browser.
+
   pdf-signature-checker:
     title: PDF signature checker
     description: Verify the signatures of a PDF file. A signed PDF file contains one or more signatures that may be used to determine whether the contents of the file have been altered since the file was signed.
