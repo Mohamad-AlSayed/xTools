@@ -15,6 +15,18 @@ import { tool as markdownToHtml } from './markdown-to-html';
 import { tool as pdfSignatureChecker } from './pdf-signature-checker';
 import { tool as pdfMerger } from './pdf-merger';
 import { tool as pdfSplitter } from './pdf-splitter';
+import { tool as listSorter } from './list-sorter';
+import { tool as listShuffler } from './list-shuffler';
+import { tool as listReverser } from './list-reverser';
+import { tool as listDuplicateRemover } from './list-duplicate-remover';
+import { tool as listUniqueFinder } from './list-unique-finder';
+import { tool as listFrequencyCounter } from './list-frequency-counter';
+import { tool as listGrouper } from './list-grouper';
+import { tool as listRotator } from './list-rotator';
+import { tool as listTruncator } from './list-truncator';
+import { tool as listItemWrapper } from './list-item-wrapper';
+import { tool as listItemUnwrapper } from './list-item-unwrapper';
+import { tool as listRepeater } from './list-repeater';
 import { tool as jsonValidator } from './json-validator';
 import { tool as jsonEscaper } from './json-escaper';
 import { tool as jsonKeySorter } from './json-key-sorter';
@@ -142,7 +154,6 @@ export const toolsByCategory: ToolCategory[] = [
       yamlToToml,
       jsonToYaml,
       jsonToToml,
-      listConverter,
       tomlToJson,
       tomlToYaml,
       xmlToJson,
@@ -174,6 +185,10 @@ export const toolsByCategory: ToolCategory[] = [
   {
     name: 'CSV',
     components: [csvToJson, tsvToJson, csvToXml, csvToYaml, csvToTsv, csvSeparatorChanger, csvTransposer, csvRecordChecker, csvColumnInserter, csvColumnSwapper],
+  },
+  {
+    name: 'List',
+    components: [listConverter, listSorter, listShuffler, listReverser, listDuplicateRemover, listUniqueFinder, listFrequencyCounter, listGrouper, listRotator, listTruncator, listItemWrapper, listItemUnwrapper, listRepeater],
   },
   {
     name: 'PDF',
